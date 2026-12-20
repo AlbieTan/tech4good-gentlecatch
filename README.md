@@ -1,26 +1,40 @@
 # GentleCatch
 
-**Project status — completed and handed over, 12 November 2026.** The current team's Tech4Good project has ended. This repository preserves the developed prototype and documentation for the next team to continue from. Completion of the project does not establish that the remaining tracking and Raspberry Pi performance limitations have been resolved.
+A camera-controlled movement game developed for Precious Active Ageing Centre. Players move their hands to catch falling garden shapes and avoid hazards, either on their own or in a local split-screen game with another player.
+
+**[Play the browser demo](https://tech4good-gentlecatch.vercel.app/)** · **[Raspberry Pi kiosk guide](docs/raspberry-pi-kiosk.md)** · **[Developer handover](docs/getting-started-next-team.md)**
+
+## The experience
+
+GentleCatch brings game selection and play into one camera-based flow for older adults. Players can choose the player count, pace and round length with hand gestures, then play seated or standing. A staff-operated menu and keyboard practice mode offer alternative ways to get started.
+
+The kiosk returns to its gesture menu after each round, so the next session can begin without a mouse once camera access has been configured. Adjustable pace and short rounds let players choose how they want to play.
+
+![Camera-only round-time menu, with the camera feed omitted](docs/screenshots/kiosk-menu.png)
+
+*Players hold a hand beside their face to choose a round length. This documentation preview omits the camera feed.*
+
+![Two-player split-screen gameplay preview](docs/screenshots/pvp-preview.png)
+
+*Local two-player gameplay with sample scores and cursors. In a live session, the camera feed appears behind the game; no player is captured in this preview.*
+
+## My contribution
+
+I built on [Hakrrrm's initial Tech4Good prototype](https://github.com/Hakrrrm/tech4good), developing the later interface, camera-only kiosk flow and local two-player versions. My work focused on connecting setup, player registration, gameplay and results into a repeatable session, alongside Raspberry Pi deployment and handover documentation for the next team.
+
+The project brought together interface design, browser-based movement tracking and the practical requirements of running a shared kiosk. The developed prototype includes gesture-based setup, solo and two-player play, and automatic return to the menu. Sustained tracking performance on the target Raspberry Pi still needs further validation.
+
+## Project status and handover
+
+**Completed and handed over on 12 November 2026.** The team's Tech4Good project has ended, and this repository preserves the prototype and documentation for future development. Handover does not mean the remaining tracking and Raspberry Pi performance limitations have been resolved; see the deployment checks and known limitations below.
 
 **Next team:** start with the [developer getting-started and handover guide](docs/getting-started-next-team.md).
 
 | Resource | Link |
 | --- | --- |
 | Original foundation by Hakrrrm | [Hakrrrm/tech4good](https://github.com/Hakrrrm/tech4good) |
-| Developed GentleCatch version by AlbieTan | [AlbieTan/Tech4Good-GentleCatch](https://github.com/AlbieTan/Tech4Good-GentleCatch) |
+| Developed GentleCatch version by AlbieTan | [AlbieTan/tech4good-gentlecatch](https://github.com/AlbieTan/tech4good-gentlecatch) |
 | Browser testing site | [GentleCatch on Vercel](https://tech4good-gentlecatch.vercel.app/) |
-
-GentleCatch is a browser-based movement game designed for Precious Active Ageing Centre. Players move their hands to catch falling garden shapes and avoid hazards. It supports a camera-only kiosk flow for older adults, a staff-operated classic setup screen, solo play, and a local two-player split-screen score battle.
-
-**[Play the deployed game](https://tech4good-gentlecatch.vercel.app/)** · **[Raspberry Pi kiosk guide](docs/raspberry-pi-kiosk.md)**
-
-![Camera-only round-time menu, with the camera feed omitted](docs/screenshots/kiosk-menu.png)
-
-*Camera-only menu preview. The dotted regions show where to hold a hand relative to a face; no camera image or person is included in this screenshot.*
-
-![Two-player split-screen gameplay preview](docs/screenshots/pvp-preview.png)
-
-*Two-player gameplay preview with sample scores and cursors. A live session shows the camera behind the game; this documentation image does not capture a player.*
 
 ## What you can play
 
@@ -95,8 +109,8 @@ The `?preview=...` routes used to make the screenshots above are development-onl
 2. Clone this branch on the Pi and build it, or build on another computer and copy the resulting `dist/` directory to the Pi:
 
    ```bash
-   git clone --branch v9-final-debugging-edits https://github.com/AlbieTan/Tech4Good-GentleCatch.git
-   cd Tech4Good-GentleCatch
+   git clone --branch v9-final-debugging-edits https://github.com/AlbieTan/tech4good-gentlecatch.git
+   cd tech4good-gentlecatch
    npm ci
    npm run build
    python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
