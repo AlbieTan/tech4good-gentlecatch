@@ -24,6 +24,16 @@ I built on [Hakrrrm's initial Tech4Good prototype](https://github.com/Hakrrrm/te
 
 The project brought together interface design, browser-based movement tracking and the practical requirements of running a shared kiosk. The developed prototype includes gesture-based setup, solo and two-player play, and automatic return to the menu. Sustained tracking performance on the target Raspberry Pi still needs further validation.
 
+## User testing and design decisions
+
+**Keeping the interaction simple.** During user testing, older adults expressed a preference for a simple experience. An additional controller introduced another component to learn and manage, so we shifted towards camera-based gesture control for both setup and gameplay.
+
+**Adding a shared experience.** Participants also wanted multiplayer, which led us to explore local two-player play. Supporting two players made tracking more demanding, particularly when hands overlapped or players moved close together, creating trade-offs between responsiveness and reliable player tracking.
+
+**Comparing tracking approaches.** We retained palm tracking as the default and introduced an optional pose-first tracking beta to compare how the approaches handle two-player interaction. The beta remains an exploratory alternative, with its own performance requirements.
+
+**What remains unresolved.** Tracking can still become unreliable when players overlap or bystanders enter the camera view. Sustained solo and multiplayer performance on the target Raspberry Pi also needs further validation. These limitations are documented in the handover to guide the next team's testing and development.
+
 ## Project status and handover
 
 **Completed and handed over on 12 November 2026.** The team's Tech4Good project has ended, and this repository preserves the prototype and documentation for future development. Handover does not mean the remaining tracking and Raspberry Pi performance limitations have been resolved; see the deployment checks and known limitations below.
