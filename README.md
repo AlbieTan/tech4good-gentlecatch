@@ -4,6 +4,8 @@ A camera-controlled movement game developed for Precious Active Ageing Centre. P
 
 **[Play the browser demo](https://tech4good-gentlecatch.vercel.app/)** · **[Raspberry Pi kiosk guide](docs/raspberry-pi-kiosk.md)** · **[Developer handover](docs/getting-started-next-team.md)**
 
+**Status:** Completed and handed over on 12 November 2026.
+
 ## The experience
 
 GentleCatch brings game selection and play into one camera-based flow for older adults. Players can choose the player count, pace and round length with hand gestures, then play seated or standing. A staff-operated menu and keyboard practice mode offer alternative ways to get started.
